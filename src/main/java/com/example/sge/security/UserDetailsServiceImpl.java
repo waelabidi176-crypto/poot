@@ -1,7 +1,7 @@
 package com.example.sge.security;
 
 import com.example.sge.model.Utilisateur;
-import com.example.sge.repository.UtilisateurRepository;
+import com.example.sge.Repositories.UtilisateurRepository;
 
 import org.springframework.security.core.userdetails.*;
 import org.springframework.security.core.authority.SimpleGrantedAuthority;

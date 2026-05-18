@@ -1,4 +1,4 @@
-package com.example.sge.repository;
+package com.example.sge.Repositories;
 
 import com.example.sge.model.Utilisateur;
 import org.springframework.data.jpa.repository.JpaRepository;

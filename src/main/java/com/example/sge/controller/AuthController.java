@@ -4,7 +4,7 @@ import com.example.sge.dto.AuthResponse;
 import com.example.sge.dto.LoginRequest;
 import com.example.sge.model.Role;
 import com.example.sge.model.Utilisateur;
-import com.example.sge.repository.UtilisateurRepository;
+import com.example.sge.Repositories.UtilisateurRepository;
 import com.example.sge.security.JwtService;
 
 import org.springframework.http.HttpStatus;
